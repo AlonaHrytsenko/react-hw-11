@@ -1,0 +1,9 @@
+.navWrapper {
+  display: flex;
+  align-items: center;
+
+  text-decoration: none;
+  gap: 10px;
+  max-width: fit-content;
+  padding: 5px;
+}

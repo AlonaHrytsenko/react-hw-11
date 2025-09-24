@@ -1,0 +1,9 @@
+.header {
+  margin-left: 15px;
+}
+.list {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
